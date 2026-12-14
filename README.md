@@ -2,8 +2,6 @@
 
 Videojuego **Brick Breaker (rompe ladrillos)** desarrollado para Android en **Kotlin**, utilizando **OpenGL ES 2.0** (`GLSurfaceView`) para el renderizado en tiempo real y **Android Canvas** para la interfaz HUD superpuesta, en orientación horizontal y modo inmersivo de pantalla completa.
 
-> Para consultar la arquitectura completa, decisiones de diseño, balance de dificultad y detalle técnico por módulo, revisa [INFORME.md](INFORME.md).
-
 ---
 
 ## Características principales
